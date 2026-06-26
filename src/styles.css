@@ -1,1 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Inter', sans-serif !important;
+  font-optical-sizing: auto !important;
+}
+
+.content-titles {
+  gap: .25rem;
+  margin-bottom: 2rem;
+}
+
+.custom-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 2.25rem;
+  letter-spacing: 0;
+  margin-bottom: .25rem;
+}
+
+.custom-subtitle {
+  font-weight: 400;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+  margin-bottom: 0;
+  color: #64748b;
+}
+
+.disabled {
+  opacity: 50%;
+  cursor: not-allowed !important;
+
+  &:hover {
+    opacity: 50% !important;
+  }
+}

@@ -1,0 +1,6 @@
+<button [ngClass]="disabled ? 'disabled' : ''" class="custom-button" [disabled]="disabled">
+  @if(btnPhClass) {
+    <i class="{{ btnPhClass }}"></i>
+  }
+  {{ btnText }}
+</button>

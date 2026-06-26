@@ -1,0 +1,106 @@
+.custom-card {
+  max-width: 42rem;
+  gap: 1.25rem;
+  border-radius: .5rem;
+  border: .0625rem solid #e2e8f0;
+  padding: 2rem;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  letter-spacing: 0;
+  color: #1a2856;
+  margin-bottom: 1.25rem;
+}
+
+label.form-label {
+  font-weight: 500;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+  color: #1a2856;
+}
+
+.activity-group {
+  margin-bottom: 2rem;
+}
+
+.item-list {
+  width: 100%;
+  border: .0625rem solid #e2e8f0;
+  border-radius: .5rem;
+  padding: 1rem;
+  gap: .75rem;
+
+  & .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  & hr {
+    all: unset;
+    display: block;
+    height: .0625rem;
+    background-color: #e2e8f0;
+    margin-block: .75rem;
+  }
+}
+
+.remove-btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  & > i {
+    padding: .375rem;
+    color: #e95f5f;
+    font-size: 1rem;
+    border-radius: .25rem;
+
+    &:hover {
+      background-color: #e2e8f0;
+    }
+  }
+}
+
+.custom-input {
+  border: .0625rem solid #e2e8f0;
+  border-radius: .375rem;
+  padding: .5rem .75rem;
+  height: 2.5rem;
+
+  &:focus {
+    border-color: #3b5ac2;
+    box-shadow: none;
+  }
+}
+
+.custom-input-group {
+  margin-bottom: 1.25rem !important;
+}
+
+.custom-input-group:has(input:focus) label {
+  color: #3b5ac2;
+}
+
+.error-message {
+  gap: .25rem;
+  color: #d71d1d;
+  margin-top: .5rem;
+
+  & > p {
+    font-weight: 400;
+    font-size: .75rem;
+    line-height: 1rem;
+    letter-spacing: 0;
+    vertical-align: middle;
+  }
+}
+
+.text-danger-label {
+  color: #d71d1d !important;
+}

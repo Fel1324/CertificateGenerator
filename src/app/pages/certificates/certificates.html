@@ -1,0 +1,32 @@
+<div class="d-flex flex-column align-items-center">
+  <div class="text-center content-titles">
+    <h1 class="fw-bold custom-title">Certificados gerados</h1>
+    <p class="text-muted custom-subtitle">Visualize todos os certificados gerados</p>
+  </div>
+
+  @if(certificates.length === 0) {
+    <div class="custom-card w-100">
+      <i class="ph ph-certificate"></i>
+
+      <div class="custom-warning-titles">
+        <h3 class="card-title">Nenhum certificado gerado</h3>
+        <p class="card-subtitle">Gere certificados para consultar o histórico</p>
+      </div>
+
+      <app-secondary-button routerLink="/certificado/novo" btnText="Gerar certificado">
+      </app-secondary-button>
+    </div>
+  }
+
+  @if(certificates.length > 0) {
+    <div class="list-certificates w-100">
+      @for(certificate of certificates; track $index) {
+        <app-item-certificate
+          [studentName]="certificate.name"
+          [emissionDate]="certificate.emissionDate"
+          [id]="certificate.id"
+        />
+      }
+    </div>
+  }
+</div>
