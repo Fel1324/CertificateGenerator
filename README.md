@@ -1,59 +1,68 @@
-# CertificateGenerator
+# Certificate Generator
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.11.
+Um aplicativo em Angular para criar, visualizar e baixar certificados.
 
-## Development server
+<br>
 
-To start a local development server, run:
+## ✨ Visão geral
 
-```bash
-ng serve
-```
+O Certificate Generator é uma aplicação web que permite registrar informações de certificados, como nome do participante, atividades realizadas e data de emissão. A partir disso, o usuário pode visualizar o certificado em uma página dedicada e exportá-lo como imagem PNG.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+<br>
 
-## Code scaffolding
+## 🌟 Funcionalidades
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Cadastro de novos certificados com nome e atividades;
+- Listagem dos certificados já criados;
+- Visualização detalhada de cada certificado;
+- Geração de imagem do certificado em formato PNG;
+- Persistência simples no navegador via localStorage.
 
-```bash
-ng generate component component-name
-```
+<br>
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🛠️ Tecnologias utilizadas
 
-```bash
-ng generate --help
-```
+- Angular 21;
+- TypeScript;
+- Bootstrap para estilos;
+- html2canvas para exportação do certificado;
+- uuid para geração de identificadores únicos;
+- RxJS e Angular Router para navegação reativa.
 
-## Building
+<br>
 
-To build the project run:
+## ▶️ Como executar
 
-```bash
-ng build
-```
+Certifique-se de ter o Node.js e o npm instalados.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+1. Instale as dependências:
+   ```bash
+   npm install
+   ```
+2. Inicie o projeto:
+   ```bash
+   npm start
+   ```
+3. Acesse no navegador:
+   ```text
+   http://localhost:4200
+   ```
 
-## Running unit tests
+<br>
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 💡 Observações
 
-```bash
-ng test
-```
+- Os certificados são salvos no armazenamento local do navegador, então permanecem disponíveis mesmo após recarregar a página;
+- A aplicação é simples e voltada para demonstração e aprendizado, sem backend.
 
-## Running end-to-end tests
+<br>
 
-For end-to-end (e2e) testing, run:
+## 📄 Licença
 
-```bash
-ng e2e
-```
+Este projeto está licenciado sob a [MIT License](LICENSE).
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+<br>
 
-## Additional Resources
+Desenvolvido com ❤️ como parte do Curso Introdutório de Angular da Rocketseat.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+> Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
